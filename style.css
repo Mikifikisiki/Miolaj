@@ -1,0 +1,114 @@
+#b1
+{
+    display: block;
+}
+#main
+{
+    width: 300px;
+    height: 300px;
+    margin: auto;
+    margin-top: 350px;
+    padding-left: 150px;
+
+    font-size: 200%;
+}
+#main button
+{
+    font-size: 200%;
+}
+#liczba
+{
+    font-size: 300%;
+}
+#Miolaj
+{
+    display: none;
+    font-size: 300%;
+    margin: auto;
+}
+#m1
+{
+   display: flex;
+   font-size: 200%;
+}
+
+@keyframes gummy-btn-hover {
+	40% {
+		transform: scale(1.05);
+		border-radius: 10px;
+	}
+	70% {
+		transform: scale(1.05);
+		border-radius: 16px;
+	}
+	100% {
+		transform: scale(1.05);
+		border-radius: 10px;
+	}
+}
+
+@keyframes gummy-btn-press {
+	75% {
+		transform: scale(0.85);
+		border-radius: 32px;
+	}
+	100% {
+		transform: scale(0.9);
+		border-radius: 20px;
+	}
+}
+
+html {
+	font-size: 20px;
+	font-family: "Sour Gummy", sans-serif;
+}
+
+body {
+	height: 100vh;
+	display: flex;
+	flex-flow: column nowrap;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+	background: #fff;
+}
+
+button {
+	position: relative;
+	padding: 8px;
+	background-color: rgb(206, 38, 8);
+	color: #000;
+	border: 3px solid rgb(206, 38, 8);
+	border-radius: 16px;
+	font-family: inherit;
+	font-size: 1rem;
+	font-weight: 700;
+	transition: all linear 0.2s;
+}
+button:hover {
+	transform: scale(1.05);
+	border-radius: 10px;
+	animation: 0.5s linear gummy-btn-hover;
+	cursor: pointer;
+}
+button:active {
+	transform: scale(0.9);
+	border-radius: 20px;
+	animation: 0.2s linear gummy-btn-press;
+}
+
+button:before {
+	content: "";
+	position: absolute;
+	top: 5px;
+	right: 12px;
+	width: 70%;
+	height: 4px;
+	background-color: #fff;
+	border-radius: 8px;
+}
+
+.gummy-cherry {
+	background-color: #f46;
+	border-color: #a24;
+}
